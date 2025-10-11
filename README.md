@@ -26,6 +26,13 @@ Built with **, Express, React, Node.js** and **Razorpay API** for handling onlin
 ```bash
 git clone https://github.com/<your-username>/<your-repo-name>.git
 ```
+### 🔑 Environment Variables (very important step and do in this  order only)
+#### Go to PAYMENT-GATEWAY/BACKEND/config/config.env and  add your :
+RAZORPAY_KEY_ID=your_key_id  
+RAZORPAY_KEY_SECRET=your_key_secret   
+PORT=8000
+
+---
 
 ### 2.Install BACKEND dependancies
 ```
@@ -42,13 +49,7 @@ cd PAYMENT-GATEWAY/Frontend/example_frontend
 npm install
 npm run dev
 ```
-### 🔑 Environment Variables
-#### Create a .env file inside BACKEND/ and add:
-RAZORPAY_KEY_ID=your_key_id  
-RAZORPAY_KEY_SECRET=your_key_secret   
-PORT=8000
 
----
 
 ## 🧪 Testing Payments
 
