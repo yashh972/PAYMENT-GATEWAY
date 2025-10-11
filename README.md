@@ -29,9 +29,7 @@ git clone https://github.com/<your-username>/<your-repo-name>.git
 
 ### 2.Install BACKEND dependancies
 ```
-cd PAYMENT GATEWAY
-
-cd BACKEND
+cd PAYMENT-GATEWAY/BACKEND
 npm install
 npm start
 
@@ -40,7 +38,7 @@ npm start
 ### 3.Install Frontend dependancies
 #### open new terminal
 ```
-cd PAYMENT GATEWAY/Frontend/example_frontend
+cd PAYMENT-GATEWAY/Frontend/example_frontend
 npm install
 npm run dev
 ```
