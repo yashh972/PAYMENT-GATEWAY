@@ -42,7 +42,7 @@ npm start
 ```
 cd Frontend
 npm install
-npm runn dev
+npm run dev
 ```
 ### 🔑 Environment Variables
 #### Create a .env file inside BACKEND/ and add:
