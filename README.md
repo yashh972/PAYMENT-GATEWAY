@@ -40,7 +40,7 @@ npm start
 ### 3.Install Frontend dependancies
 #### open new terminal
 ```
-cd Frontend
+cd PAYMENT GATEWAY/Frontend/example_frontend
 npm install
 npm run dev
 ```
