@@ -56,10 +56,12 @@ npm run dev
 #### Use Razorpay Test Mode with sample cards:
 
 Card: 4111 1111 1111 1111
-
 Expiry: Any future date
-
 CVV: Any 3 digits
+
+IF YOU WANT TO TRY UPI WAY IN TEST MODE API 
+try -succes@razorpay
+
 ---
 ## 📌 Future Improvements
 
